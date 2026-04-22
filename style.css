@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #777777;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+li {
+    display: inline-block;
+    width: 5%;
+}
+
+.ativo {
+    color: #ad9966;
+}
+
+a {
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+#logo {
+    width: 20%;
+    vertical-align: middle;
+}
+
+#logo img {
+    width: 66.81px;
+    height: 79.38px;
+    margin-top: 10px;
+}
+
+.relative {
+    position: relative;
+}
+
+.home-banner-area {
+    height: 78vh;
+    background-image: url(header-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.home-banner-content {
+    text-align: center;
+    color: #fff;
+
+    
+}
+
+.home-banner-content hr {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.home-banner-content col-lg-5{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+hr {
+    display: block;
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+    color: gray;
+    unicode-bidi: isolate;
+}
+
+
+
+.home-banner-content h1 {
+    color: #fff;
+    font-size: 72px;
+    text-transform: uppercase;
+    letter-spacing: 10.8px;
+}
+
+.home-banner-content p {
+    font-size: 18px;
+    text-transform: uppercase;
+    padding-top: 8px;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    color: #000;
+    line-height: 1.2em;
+    margin-bottom: 0;
+    margin-top: 0;
+    font-weight: normal;
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+section {
+    display: block;
+}
+
+.container{ position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%, -50%);}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+.alinharMenu{
+    -ms-flex-align: center !important;
+    align-items: center !important;
+}
+
+.tituloDaily{
+    padding-bottom: 30px;
+}
+
+.tituloDaily h1{
+    margin-bottom: 20px;
+        font-size: 48px;
+        line-height: 1.5;
+        letter-spacing: 7.2px;
+        text-transform: uppercase; 
+    }
+
+
+
+.menuDireito {
+    margin-bottom: 80px;
+    padding: 120px 0px;
+    text-align: center;
+    background: #faf5f0;
+}
+   
+.menus h3 {
+font-size: 21px;
+position: relative;
+padding-bottom: 20px;
+font-style: italic;
+text-transform: uppercase;
+margin-bottom: 50px;
+   }
+
+   .row {
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+   }
+
+
+.footer-area {
+    background-color: #04091e;
+}
